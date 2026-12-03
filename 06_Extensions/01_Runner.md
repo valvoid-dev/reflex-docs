@@ -175,23 +175,7 @@ be set freely. If you run the configured command, you should see the
 example output `###`:
 
 ```
-php dependencies/valvoid/reflex/reflex extension
-```
-
-## Custom CLI File
-
-To shorten the previous command, create the file `reflex` in your project
-root with the following content:
-
-```php
-require __DIR__ . "/dependencies/valvoid/reflex/reflex";
-```
-
-This allows you to interact with Reflex without referencing the dependency
-path directly:
-
-```bash
-php reflex extension
+./reflex extension
 ```
 
 ## Separated Environments

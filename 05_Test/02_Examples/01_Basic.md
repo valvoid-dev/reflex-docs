@@ -93,7 +93,7 @@ After creating the production and test files shown above, run the default
 test runner again:
 
 ```bash
-php reflex units
+./reflex units
 ```
 
 This time, Reflex discovers the custom test file and executes its test

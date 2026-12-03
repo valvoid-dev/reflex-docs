@@ -39,7 +39,7 @@ Now, pass the `units` ID to boot the default test runner, which searches for
 custom tests in the absolute `tests` directory:
 
 ```bash
-php reflex units
+./reflex units
 ```
 
 Since no custom tests exist yet, it reports zero executed tests and zero

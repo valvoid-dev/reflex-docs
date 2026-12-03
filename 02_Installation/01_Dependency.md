@@ -2,10 +2,8 @@
 
 ## Required Environment
 
-Reflex requires at least PHP `8.2.0` to run and the [Fusion PHP package manager](https://valvoid.com/registry/packages/1/fusion-php-package-manager)
-to be built as a dependency package into your project. If you plan to
-measure code coverage, ensure the optional `xdebug` extension is available
-and configured.
+Reflex requires at least PHP `8.2.0` to run and the [Fusion](https://valvoid.com/registry/packages/1/fusion-php-package-manager) 
+PHP package manager to be built as a dependency package into your project. If you plan to measure code coverage, ensure the optional `xdebug` extension is available and configured.
 
 > Code coverage must be explicitly enabled by setting `xdebug.mode=coverage`
 > in `php.ini` or an `xdebug.ini` (file name suffix) configuration file.
@@ -75,26 +73,14 @@ mapped single-file configuration:
 ]
 ```
 
-For interaction, Reflex provides the `reflex` CLI file. Verify the installation
-by checking the version:
+For terminal interaction, Reflex provides the executable `reflex` CLI file, which Fusion registers in the project root directory by default. Verify the installation by checking the version:
 
 ```
-php dependencies/valvoid/reflex/reflex -v
+./reflex -v
 ```
 
-## Custom CLI File
+If you use a common executable directory, include its path when invoking the command:
 
-To shorten the previous command, you can create a custom CLI entry
-point for Reflex. For example, create a file named `reflex` in your project 
-root with the following content:
-
-```php
-require __DIR__ . "/dependencies/valvoid/reflex/reflex";
 ```
-
-This allows you to interact with Reflex without referencing the dependency 
-path directly:
-
-```bash
-php reflex -v
+./<common_dir>/reflex -v
 ```

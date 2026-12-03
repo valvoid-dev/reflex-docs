@@ -10,7 +10,7 @@ to temporarily override the persisted configuration. For example, you could
 disable `code` coverage by setting it to `null` as follows:
 
 ```bash
-php reflex units code=null
+./reflex units units.code=null
 ```
 
 ## Standalone Flag Options
@@ -19,7 +19,7 @@ Reflex also supports standalone flag options, which can be run as individual
 commands. For example, to check the installed version:
 
 ```bash
-php reflex --version
+./reflex --version
 ```
 
 - `-h` | `--help`: Display help information.
