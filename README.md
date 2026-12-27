@@ -1,13 +1,10 @@
-# Box Docs
+# Reflex Docs
 
-This repository is the separated documentation for the [Reflex PHP testing framework](https://gitlab.com/valvoid/reflex/code).
-For a user-friendly, rendered version of this documentation, visit the [detail page](https://valvoid.com/registry/packages/110/reflex-php-testing-framework/docs)
-of the package.
+This repository contains the documentation for the [Reflex](https://github.com/valvoid-dev/reflex) PHP testing framework. For a user-friendly, rendered version of the documentation, visit the package's [detail page](https://valvoid.com/registry/packages/110/reflex-php-testing-framework/docs).
 
 ## Contribution
 
-Each merge request serves as confirmation to transfer ownership to the project
-and must meet the following criteria:
+Each merge request serves as confirmation of ownership transfer to the project and must meet the following criteria:
 
 - The code is your own intellectual property.
 - Neutral content. Free from political bias, for example.
