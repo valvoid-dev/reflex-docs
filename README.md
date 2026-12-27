@@ -1,8 +1,11 @@
-# Box Docs
+# Reflex Docs
 
 This repository is the separated documentation for the [Reflex PHP testing framework](https://gitlab.com/valvoid/reflex/code).
 For a user-friendly, rendered version of this documentation, visit the [detail page](https://valvoid.com/registry/packages/110/reflex-php-testing-framework/docs)
 of the package.
+
+> [!important] 
+> This repository is a read-only mirror. For active development, contributions and issue tracking, visit the [GitHub](https://github.com/valvoid-dev).
 
 ## Contribution
 
